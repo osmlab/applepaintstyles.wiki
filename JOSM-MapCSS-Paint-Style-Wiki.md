@@ -31,6 +31,7 @@
   20. [Show landuse labels](#Show-landuse-labels)
   21. [Show unconnected nodes](#Show-unconnected-nodes)
   22. [Alternative highways](#Alternative-highways)
+  23. [Highlight pedestrian accessibility](#pedestrian-access)
 
 </details>
 
@@ -217,6 +218,9 @@ Enabling this setting will highlight waynodes which do not connect to another fe
 * #### Alternative highways
 Enabling this setting will change the base style
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/AlternateHighway.png]]
+
+* #### Highlight pedestrian accessibility
+Enabling this setting will highlight pedestrian tags using green (can access) or red (cannot access) coloring, designated access icons and sidewalk hashs 
 
 
 
