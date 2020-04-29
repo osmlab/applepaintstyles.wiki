@@ -105,10 +105,12 @@ By default the 'Hide icons (at low zoom)', 'Areas drawn with partial fill', 'Inl
 Here is documentation on each setting within the paint style
 * #### Display address labels
 Enabling this setting will display the 'name' field of any POI (Point of Interest). This includes building names, address numbers, shop names, and tourism feature names.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/POILabel.png]]
 
 * #### Areas drawn with partial fill
 Enabling this setting will cause area features to only style around the border of the feature. This helps with visibility and rendering when multiple areas overlap.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/AreaPartialFill.png]]
 
 * #### Hide tagged waynodes at low zoom
@@ -116,22 +118,27 @@ Enabling this setting will hide nodes which have tags on them, and that are part
 
 * #### Large nodes (all zoom levels)
 Enabling this setting will enlarge connection nodes.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/LargeNodes.png]]
 
 * #### Display highway ref labels
 Enabling this setting will display the 'ref' tag, instead of the 'name' tag, on highway features.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/RefLabels.png]]
 
 * #### Display larger highway and place name labels
 Enabling this setting will enlarge the 'name' label on highway and place features. It will also render these labels at lower zoom levels.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/LargeHighwayPlaceLabels.png]]
 
 * #### Display destinations on ways and relations
 Enabling this setting will highlight features with any 'destination' tag or a member of a 'destination_sign' relation. It will also display a label for the 'from' and 'to' roles if applicable. 
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/Destinations.png]]
 
 * #### Remove all street labels
 Enabling this setting will remove all labels on highway features. This is useful in data dense areas, or at low zoom levels. 
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/RemoveStreetLabels.png]]
 
 * #### Hide icons (at low zoom)
@@ -140,10 +147,12 @@ Enabling this setting will hide POI icons and their labels at low zoom.
 
 * #### Highlight continuous roads
 Enabling this setting will highlight roads segments based on their way ID. Each road segment will be styled using one of 32 random colors. This can be used to identify roads which may need to be split. 
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/ContinuousRoads.png]]
 
 * #### Inline validation checks
 Enabling this setting will highlight a variety of data validation errors directly in the map display without having to validate!
+
 >  - **Roundabout Check**: Check for missing 'roundabout' tags on circular geometry
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/RoundaboutCheck.png]]
 >  - **Motorway Oneway Checks**: Check for 'oneway' tags on motorway and motorway_links 
@@ -177,50 +186,62 @@ Enabling this setting will highlight a variety of data validation errors directl
 
 * #### Z-Index check
 Enabling this setting will highlight features based on their 'layer' tag.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/ZIndexCheck.png]]
 
 * #### Sensitive features
 Enabling this setting will highlight features which are sensitive or require additional caution when editing. Examples include admin boundaries, military features, and place features.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/SensitiveFeature.png]]
 
 * #### Highlight highways by int_ref Tag
 Enabling this setting will highlight highways with an 'int_ref' tag using one of 32 random colors. This can be used to check for gaps or inconsistencies in the 'int_ref' road network.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/HighlightIntRef.png]]
 
 * #### Check for missing or mismatching refs
 Enabling this setting will highlight roads with missing 'ref' tags, or roads where there is a mismatch between the 'ref' value on the way and the relation.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/MissingRef.png]]
 
 * #### Highlight one-way roads
 Enabling this setting will highlight roads with a 'oneway' tag.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/HighlightOneway.png]]
 
 * #### Highlight bus routes
 Enabling this setting will highlight bus route relations using one of 32 random colors.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/HighlighBusRoutes.png]]
 
 * #### Highlight highways by ref tag
 Enabling this setting will highlight highways with a 'ref' tag using one of 32 random colors. This can be used to check for gaps or inconsistencies in the 'ref' road network.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/HighlightRef.png]]
 
 * #### Highlight associatedStreets
 Enabling this setting will highlight all members of an 'associatedStreet' relation using one of 32 random colors.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/HighlightAssociatedStreets.png]]
 
 * #### Show landuse labels
 Enabling this setting will label landuse features with their 'landuse' tag. 
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/ShowLanduseLabels.png]]
 
 * #### Show unconnected nodes
 Enabling this setting will highlight waynodes which do not connect to another feature. 
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/UnconnectedNodes.png]]
 
 * #### Alternative highways
-Enabling this setting will change the base style
+Enabling this setting will change the base style.
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/AlternateHighway.png]]
 
 * #### Highlight pedestrian accessibility
-Enabling this setting will highlight pedestrian tags using green (can access) or red (cannot access) coloring, designated access icons and sidewalk hashs 
+Enabling this setting will highlight pedestrian tags using green (can access) or red (cannot access) coloring, designated access icons and sidewalk hashing. 
+
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/pedestrian-access.png]]
 
 
