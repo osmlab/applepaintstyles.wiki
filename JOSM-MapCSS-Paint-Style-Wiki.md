@@ -31,7 +31,7 @@
   20. [Show landuse labels](#Show-landuse-labels)
   21. [Show unconnected nodes](#Show-unconnected-nodes)
   22. [Alternative highways](#Alternative-highways)
-  23. [Highlight pedestrian accessibility](#pedestrian-access)
+  23. [Highlight pedestrian accessibility](#Highlight-pedestrian-accessibility)
 
 </details>
 
