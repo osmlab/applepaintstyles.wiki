@@ -221,7 +221,7 @@ Enabling this setting will change the base style
 
 * #### Highlight pedestrian accessibility
 Enabling this setting will highlight pedestrian tags using green (can access) or red (cannot access) coloring, designated access icons and sidewalk hashs 
-
+[[https://github.com/osmlab/applepaintstyles/blob/images/images/pedestrian-access.png]]
 
 
 ### Style Guide
