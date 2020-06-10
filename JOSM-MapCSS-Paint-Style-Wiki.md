@@ -181,6 +181,39 @@ Enabling this setting will highlight a variety of data validation errors directl
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/BuildingWithinWater.png]]
 >  - **Waterways Crossing With Buildings**: Check for waterways which cross building geometry
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/BuildingCrossingWater.png]]
+>  - **Strange Character in Tag**: Check for strange characters in tags **Keys:** `+`
+`/`
+`&`
+`<`
+`>`
+`;`
+`'`
+`"`
+`%`
+`#`
+`@`
+`\`
+`,`
+`.`
+`{`
+`}`
+`?`
+`*`
+`^`
+`$` **Values:** `+`
+`/`
+`&`
+`<`
+`>`
+`%`
+`#`
+`{`
+`}`
+`?`
+`*`
+`^`
+`$`
+[[https://github.com/osmlab/applepaintstyles/blob/images/images/strange_character_key.png]] 
 
 * #### Z-Index check
 Enabling this setting will highlight features based on their 'layer' tag.
