@@ -213,7 +213,9 @@ Enabling this setting will highlight a variety of data validation errors directl
 `*`
 `^`
 `$`
-[[https://github.com/osmlab/applepaintstyles/blob/images/images/strange_character_key.png]] 
+[[https://github.com/osmlab/applepaintstyles/blob/images/images/strange_character_key.png]]
+>  - **Invalid Multipolygon Check**: Identifies when outer member overlaps with another outer member, Identifies inner member intersecting with an outer member (both on the node and polygon), Identifies an outer member within an inner member
+[[https://github.com/osmlab/applepaintstyles/blob/images/images/invalid_polygon.png]] 
 
 * #### Z-Index check
 Enabling this setting will highlight features based on their 'layer' tag.
