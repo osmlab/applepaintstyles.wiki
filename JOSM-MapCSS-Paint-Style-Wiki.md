@@ -173,12 +173,9 @@ Enabling this setting will highlight a variety of data validation errors directl
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/BuildingAsRoad.png]]
 >  - **Building Intersecting Road Checks**: Check for buildings which intersect roads
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/building_connected_road.png]]
-
 >  - **Building Inside Building**: Check for building features which reside inside other building features
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/BuildingInBuilding.png]]
-
->  - **Water Snapped to Roads and Buildings**: Check for water features (ways only) which are snapped to roads or buildings
-[[https://github.com/osmlab/applepaintstyles/blob/images/images/water_connected_building_road.png]]
+>  - **Water Snapped to Roads and Buildings**: Check for water features (ways only) which are snapped to roads or buildings [[https://github.com/osmlab/applepaintstyles/blob/images/images/water_connected_building_road.png]]
 >  - **Buildings Within Water**: Check for buildings which reside inside water features
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/BuildingWithinWater.png]]
 >  - **Waterways Crossing With Buildings**: Check for waterways which cross building geometry
