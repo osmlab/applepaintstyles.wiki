@@ -75,7 +75,7 @@ Use this method for automatic updates
    - "+" under Active styles.
    - Name the style.
    - Paste the repo link from Step 1 into 'URL / File'. 
-       - ```https://github.com/osmlab/applepaintstyles/archive/master.zip```
+       - ```https://github.com/osmlab/applepaintstyles/archive/main.zip```
    - Ok.
 
 3. Installed! You should now see the paint style in the 'Map Paint Styles' window.
