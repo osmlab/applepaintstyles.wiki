@@ -44,6 +44,18 @@ JOSM uses MapCSS stylesheets to customize the map display. Using a series of sel
 [[https://github.com/osmlab/applepaintstyles/blob/images/images/GeneralInterchange2.png]]
 
 ## User Guide
+### JOSM Preferences Installation
+Use this method for simple installation via JOSM map paint style preferences
+
+1. Open JOSM preferences and navigate to the Map Paint Styles tab
+2. In the Available Styles window, select "Apple Paint Style"
+3. Click the arrow button to add the paint style to your list of Active Styles
+4. Click OK
+
+_Notes:_
+  * _For additional help, see the [JOSM Map Styles wiki page](https://josm.openstreetmap.de/wiki/Styles#Activatingmorestyles)_
+
+
 ### Local Copy Installation
 Use this method for manual updates
 
